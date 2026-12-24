@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MatraKPSS</title>
+<meta name="description" content="KPSS çalışırken seninle dalga geçen bulut. Arkadaşınla aynı 10 soruda kapış.">
+<meta property="og:title" content="MatraKPSS: Düelloya davetlisin">
+<meta property="og:description" content="Aynı 10 KPSS sorusu, iki kişi, dalga geçen bir bulut. İndir, kapış.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://matrakpss.github.io/kapak.jpg">
+<meta name="theme-color" content="#0D0E13">
+<link rel="icon" href="simge.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;1,900&family=Barlow:wght@500;700&display=swap">
+<style>
+:root{color-scheme:dark;--gece:#0D0E13;--kemik:#EFE9E1;--kirmizi:#E23A35;--mavi:#58B7FF;--sari:#FFD25A}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:#0b2f52;color:var(--kemik);font:500 15px/1.4 Barlow,system-ui,sans-serif;-webkit-tap-highlight-color:transparent;overflow-x:clip}
+h1,h2,.k{font-family:"Barlow Condensed",Impact,sans-serif;font-weight:900;font-style:italic;line-height:1;margin:0}
+p{margin:0}
+button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;padding:0}
+h2:focus{outline:0!important}:focus-visible{outline:3px solid var(--sari);outline-offset:2px}
+.kok{position:relative;isolation:isolate;overflow:clip;height:100svh;min-height:580px;display:grid;gap:9px 28px;padding:12px max(14px,calc((100vw - 1060px)/2)) 12px;grid-template:"ust" auto "arena" minmax(150px,1fr) "bant" auto "alan" auto "indir" auto/minmax(0,1fr)}
+.kok::before{content:"";position:absolute;inset:0;z-index:-3;background:#a81f1e;clip-path:polygon(58% 0,100% 0,100% 100%,42% 100%)}
+.isin{position:absolute;z-index:-2;left:50%;top:32%;width:260vmax;height:260vmax;margin:-130vmax;opacity:.16;background:repeating-conic-gradient(#fff 0 5deg,transparent 5deg 15deg);-webkit-mask:radial-gradient(circle,#000 5%,transparent 42%);mask:radial-gradient(circle,#000 5%,transparent 42%);animation:don 70s linear infinite}
+#kiv{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
+.ust{grid-area:ust;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.ust h1{font-size:34px;color:#fff;text-shadow:0 2px 0 #0D0E13}
+.gun{background:#0D0E13;border-radius:12px;min-height:40px;padding:0 14px;font-weight:700;font-size:14px;color:#fff}
+.vitrin{grid-area:arena;position:relative}
+.ray{height:100%;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:16px}.ray::-webkit-scrollbar{display:none}
+.ray>*{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;height:100%}
+.arena{position:relative;container-type:size}
+.slayt{position:relative;overflow:hidden;background:#0D0E13;border-radius:16px;display:grid;grid-template-columns:minmax(0,41%) minmax(0,1fr);gap:16px;text-align:left;color:#fff}
+.slayt img{position:absolute;left:5%;top:9%;width:34%;height:auto;border-radius:12px;box-shadow:0 0 0 3px #39405a;transform:rotate(-4deg);transition:transform .25s}
+.slayt:hover img,.slayt:active img{transform:rotate(0) scale(1.05)}
+.slayt>div{grid-column:2;align-self:center;padding:10px 12px 22px 0}
+.slayt .k{display:block;font-size:clamp(23px,6.4vw,32px);color:var(--sari);margin-bottom:6px}
+.slayt span{display:block;font-size:14px;line-height:1.3;padding-left:14px;position:relative;margin-top:4px}
+.slayt span::before,.bliste button::before{content:"";position:absolute;left:0;top:.42em;width:7px;height:7px;border-radius:2px;background:var(--mavi);transform:rotate(45deg)}
+.nok{position:absolute;bottom:0;left:50%;transform:translateX(-50%);display:flex}
+.nok button{width:22px;height:24px;display:grid;place-items:center}.nok button::before{content:"";width:8px;height:8px;border-radius:9px;background:#fff;opacity:.45;transition:.2s}.nok .o::before{width:18px;opacity:1;background:var(--sari)}
+.yan{position:absolute;top:50%;margin-top:-20px;width:40px;height:40px;border-radius:50%;background:#262a37;color:#fff;display:none;place-items:center;font-size:20px;font-weight:700}
+.bant{grid-area:bant;background:var(--sari);color:#14151C;margin:0 -14px;overflow:hidden;height:34px;display:flex}
+.akis{display:flex;flex:none;animation:akis 46s linear infinite}.bant:hover .akis,.bant:active .akis,.bant:focus-within .akis{animation-play-state:paused}
+@keyframes akis{to{transform:translateX(-50%)}}
+.akis button{flex:none;height:34px;padding:0 16px;font-weight:700;font-size:14px;white-space:nowrap;border-right:3px solid #14151C}.akis button:hover{background:#fff}
+.bliste{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px}.bliste button{position:relative;text-align:left;padding:8px 0 8px 17px;min-height:38px;font-weight:700}.bliste button::before{top:1em}.bliste button:hover{color:var(--sari)}
+dialog{border:0;padding:0;background:#0D0E13;color:var(--kemik);border-radius:20px;width:min(720px,calc(100vw - 24px));height:min(640px,calc(100svh - 24px));overflow:hidden}
+dialog::backdrop{background:#0D0E13cc}
+.dic{height:100%;display:grid;grid-template:minmax(0,1fr) auto/minmax(0,1fr) minmax(0,1fr);gap:12px 20px;padding:16px}
+.dic img{width:100%;height:100%;object-fit:contain;object-position:center}
+.dic h2{font-size:32px;color:var(--sari);margin-bottom:10px}.dic ul{margin:0;padding-left:18px;display:grid;gap:7px}.dyaz{align-self:center;max-height:100%;overflow:auto}
+.dal{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}.dal button{min-height:44px;border-radius:11px;background:#262a37;font-weight:700}
+.arena>*{--alt:max(24px,calc(46cqh - 21cqw))}.dov{position:absolute;bottom:var(--alt);width:min(36cqw,62cqh);touch-action:manipulation}
+.dov svg{display:block;width:100%;overflow:visible}
+#mavi{left:calc(50% - min(44cqw,84cqh))}#kizil{right:calc(50% - min(44cqw,84cqh))}
+.balon{position:absolute;z-index:2;bottom:min(calc(100% - 50px),calc(var(--alt) + min(36cqw,62cqh) + 14px));max-width:min(78%,300px);background:#fff;color:#14151C;border-radius:14px;padding:7px 12px;font-weight:700;font-size:14px;line-height:1.25}
+.balon.m{left:0}.balon.k{right:0;background:var(--sari);font:700 14px/1.25 Barlow,sans-serif}
+@keyframes don{to{transform:rotate(1turn)}}
+#mavi{left:4%;animation:sol 4.2s infinite}#kizil{right:4%;animation:sag 4.2s infinite}
+@keyframes sol{0%,30%,60%,100%{transform:none}18%{transform:translateX(9%) rotate(4deg)}46%{transform:translateX(7%)}78%{transform:translateX(12%) rotate(5deg)}}
+@keyframes sag{0%,30%,60%,100%{transform:none}18%{transform:translateX(-9%) rotate(-4deg)}46%{transform:translateX(-7%)}78%{transform:translateX(-12%) rotate(-5deg)}}
+.kil{transform-box:view-box;animation:kil 4.2s infinite}
+#mavi .kil{transform-origin:178px 118px}#kizil .kil{transform-origin:22px 118px}
+@keyframes kil{0%,100%{transform:rotate(calc(var(--y)*6deg))}10%{transform:rotate(calc(var(--y)*-24deg))}18%{transform:rotate(calc(var(--y)*40deg))}32%{transform:rotate(calc(var(--y)*70deg))}39%{transform:rotate(calc(var(--y)*14deg))}46%{transform:rotate(calc(var(--y)*44deg))}70%{transform:rotate(calc(var(--y)*-30deg))}78%{transform:rotate(calc(var(--y)*46deg))}}
+.alev{transform-box:fill-box;transform-origin:50% 100%;animation:alev .42s ease-in-out infinite alternate}.alev.iki{animation-duration:.31s}
+@keyframes alev{from{transform:scale(1.02,.95)}to{transform:scale(.98,1.08)}}
+.kirp{transform-box:fill-box;transform-origin:center;animation:kirp 4s infinite}@keyframes kirp{0%,94%,100%{transform:none}97%{transform:scaleY(.08)}}
+@keyframes parla{0%,55%{left:-40%}85%,100%{left:130%}}
+.alan{grid-area:alan;height:204px;position:relative}
+.kutular{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;gap:7px;height:100%}
+.kutular button{border-radius:14px;padding:5px 6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-weight:700;font-size:14px;line-height:1.1;text-align:center;color:#fff;transition:transform .12s}
+.kutular button:active{transform:scale(.95)}
+@media(hover:hover){.kutular button:hover{transform:translateY(-3px) rotate(-1deg)}}
+.kutular svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.g{background:#14161f}.m2{background:#125A9E}.r{background:#c42d29}.s{background:var(--sari);color:#14151C!important}.w{background:var(--kemik);color:#14151C!important}
+.pano{position:absolute;inset:auto 0 0;height:max(100%,282px);background:#0D0E13;border-radius:18px;padding:12px 14px;overflow:auto;display:none;z-index:4;box-shadow:0 0 0 3px var(--mavi)}
+.acik .pano{display:block}.acik .kutular{visibility:hidden}
+.pust{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.pust h2{font-size:26px}
+.geri{min-height:40px;padding:0 14px;border-radius:10px;background:#262a37;font-weight:700;font-size:14px}
+.pano .lafi{font-weight:700;color:var(--sari);min-height:2.8em;margin-top:8px}
+.siklar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:9px}
+.siklar.iki{grid-template-columns:repeat(2,minmax(0,1fr))}
+.siklar button,.siklar a{min-height:46px;border-radius:12px;background:#262a37;color:#fff;font-weight:700;font-size:14px;line-height:1.15;padding:5px 8px;text-align:center;text-decoration:none;display:grid;place-items:center}
+.siklar .d{background:#1b72c4}.siklar .y{background:var(--kirmizi)}
+.pano ol,.pano ul{margin:0;padding-left:20px;display:grid;gap:7px}
+.gir{display:flex;gap:8px;margin-top:9px}
+.gir label{flex:1;font-size:13px}.gir input{display:block;width:100%;min-height:44px;font-size:16px;border-radius:11px;border:0;background:#262a37;color:#fff;padding:0 12px;margin-top:3px}
+.btn{min-height:44px;border-radius:11px;background:var(--mavi);color:#0D0E13;font-weight:700;padding:0 16px;display:inline-grid;place-items:center;text-decoration:none;flex:none}
+.buyuk{font-size:46px;color:#fff}
+.alt{grid-area:indir;text-align:center;font-size:13px}
+.indir{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;border-radius:15px;background:var(--sari);color:#14151C;text-decoration:none;font-size:27px;box-shadow:0 4px 0 #0D0E13;margin-bottom:9px;overflow:hidden;isolation:isolate}
+.indir:active{transform:translateY(3px);box-shadow:0 1px 0 #0D0E13}
+.indir svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.indir::after{content:"";z-index:-1;position:absolute;inset:-20% auto -20% -40%;width:26%;background:#fff;opacity:.65;transform:skewX(-20deg);animation:parla 3.2s infinite}
+@media(min-width:820px){.kok{grid-template:"ust ust" auto "arena alan" minmax(0,1fr) "arena indir" auto "bant bant" auto/minmax(0,1.2fr) minmax(0,1fr);grid-template-rows:auto minmax(260px,430px) auto auto;align-content:center;gap:16px 24px}.alan{height:auto}.ust h1{font-size:42px}.kutular button{font-size:15px}.kutular svg{width:24px;height:24px}.slayt img{top:7%}.slayt .k{font-size:44px}.slayt span{font-size:17px;margin-top:9px;padding-left:18px}.slayt span::before{top:.5em}.yan{display:grid}.yan.b{right:-20px}.yan.a{left:-20px}.bant{margin:0 calc(50% - 50vw)}.indir{margin-bottom:8px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){.dic{grid-template:minmax(0,1.7fr) auto auto/minmax(0,1fr)}.dic h2{font-size:28px;margin-bottom:6px}.dic ul{gap:3px}}
+</style>
+</head>
+<body>
+<div class="kok">
+  <div class="isin"></div><canvas id="kiv" aria-hidden="true"></canvas>
+  <header class="ust"><h1>MatraKPSS</h1><button class="gun" data-ac="gun" id="sayac">KPSS sayacı</button></header>
+  <div class="vitrin" id="vitrin"><div class="ray" id="ray" tabindex="0" aria-label="Uygulamada neler var"><div class="arena">
+    <div class="balon m" id="balon" aria-live="polite">Bana dokun, sana iki çift lafım var.</div>
+    <button class="dov" id="mavi" aria-label="Mavi buluta dokun"><svg viewBox="-12 -44 224 214"><use href="#govde" fill="url(#gm)"/><use href="#yuz"/><g class="kil" style="--y:1"><use href="#kilic" x="178" y="118" color="#3FA9FF"/></g></svg></button>
+    <button class="dov" id="kizil" aria-label="Kırmızı buluta dokun"><svg viewBox="-12 -44 224 214"><use href="#dis" class="alev" fill="url(#gk)"/><use href="#ich" class="alev iki" fill="url(#gi)"/><use href="#kizgin"/><g class="kil" style="--y:-1"><use href="#kilic" x="22" y="118" color="#FF3B3B"/></g></svg></button>
+  </div></div><button class="yan a" id="once" aria-label="Önceki">‹</button><button class="yan b" id="sonra" aria-label="Sonraki">›</button><div class="nok" id="nok"></div></div>
+  <div class="bant" aria-label="Haber bandı"><div class="akis" id="akis"></div></div>
+  <main class="alan" id="alan">
+    <div class="kutular" id="kutular"></div>
+    <section class="pano" aria-live="polite"><div class="pust"><h2 id="pbas" tabindex="-1"></h2><button class="geri" id="geri">Geri</button></div><div id="pic"></div></section>
+  </main>
+  <div class="alt"><a class="indir k" href="MatraKPSS.apk"><svg viewBox="0 0 24 24"><path d="M12 3v12M6 10l6 6 6-6M4 21h16"/></svg>Uygulamayı indir</a><p id="not">Ücretsiz, üyelik yok. Android için, 92 MB. ÖSYM ile ilgisi yoktur.</p></div>
+</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gm" x2="0" y2="1"><stop stop-color="#D6F0FF"/><stop offset="1" stop-color="#3D9BEB"/></linearGradient><radialGradient id="gk" cy=".62" r=".65"><stop stop-color="#FF9A2B"/><stop offset=".6" stop-color="#F2452C"/><stop offset="1" stop-color="#8E1016"/></radialGradient><linearGradient id="gi" x2="0" y2="1"><stop stop-color="#FF7A22"/><stop offset="1" stop-color="#FFD25A"/></linearGradient>
+<path id="govde" d="M44 120 C22 120 12 104 18 88 C8 70 24 50 44 54 C48 30 76 18 96 32 C112 14 146 20 152 46 C176 42 192 66 180 86 C190 104 176 122 156 120 C154 136 146 148 138 140 C132 134 128 134 122 146 C116 158 106 156 102 144 C98 134 92 134 86 146 C80 158 68 154 66 142 C63 130 50 138 44 120 Z"/>
+<path id="dis" d="M100 -34 C108 -8 128 -2 132 -24 C142 -2 158 14 154 34 C166 30 170 14 168 2 C192 28 204 66 192 100 C182 134 146 158 100 158 C54 158 18 134 8 100 C-2 68 8 34 30 10 C30 26 38 34 48 32 C46 10 62 -4 70 -22 C74 -4 92 -6 100 -34 Z"/>
+<path id="ich" d="M102 6 C108 22 122 24 128 14 C134 28 146 36 144 50 C156 48 160 42 160 34 C176 56 182 82 172 104 C162 130 134 146 100 146 C66 146 38 130 28 104 C20 82 26 58 42 40 C44 52 50 56 58 52 C56 36 68 26 74 14 C80 26 94 22 102 6 Z"/>
+<g id="yuz"><g class="kirp"><ellipse cx="78" cy="68" rx="9" ry="13" fill="#14151C"/><ellipse cx="122" cy="68" rx="9" ry="13" fill="#14151C"/><ellipse cx="81" cy="63" rx="3" ry="4" fill="#fff"/><ellipse cx="125" cy="63" rx="3" ry="4" fill="#fff"/></g><path d="M64 46 Q76 38 90 46M110 46Q124 38 136 46" stroke="#14151C" stroke-width="6" stroke-linecap="round" fill="none"/><ellipse cx="60" cy="88" rx="8" ry="5" fill="#FF9DBB" opacity=".8"/><ellipse cx="142" cy="88" rx="8" ry="5" fill="#FF9DBB" opacity=".8"/><path d="M84 88Q102 112 120 86Z" fill="#14151C"/></g>
+<g id="kizgin" fill="#14151C"><path d="M60 62L92 74Q88 90 74 88Q62 84 60 62ZM140 62L108 74Q112 90 126 88Q138 84 140 62ZM76 104L86 98L95 106L105 98L114 106L124 100Q118 124 100 124Q82 124 76 104Z"/><circle cx="78" cy="78" r="4" fill="#FFF3B0"/><circle cx="122" cy="78" r="4" fill="#FFF3B0"/></g>
+<g id="kilic"><rect x="-13" y="-122" width="26" height="112" rx="13" fill="currentColor" opacity=".35"/><rect x="-6.5" y="-118" width="13" height="104" rx="6.5" fill="currentColor"/><rect x="-3" y="-115" width="6" height="99" rx="3" fill="#fff"/><rect x="-7" y="-15" width="14" height="30" rx="3" fill="#D5D8E0"/><path d="M-7 -4H7M-7 4H7" stroke="#3A3E4B" stroke-width="3"/></g>
+</defs></svg>
+<dialog id="dlg" aria-labelledby="dbas"><div class="dic"><img id="dres" alt=""><div class="dyaz"><h2 id="dbas"></h2><ul id="dmad"></ul></div><div class="dal"><button id="dg">Önceki</button><button id="dk">Kapat</button><button id="di">Sonraki</button></div></div></dialog>
+<script>
+{
+const $=i=>document.getElementById(i),sec=l=>l[Math.random()*l.length|0],ua=navigator.userAgent,android=/Android/i.test(ua);
+if(!android)$('not').textContent=/iPhone|iPad/i.test(ua)?"Şimdilik yalnızca Android telefonda çalışır, iPhone'a kurulmaz.":'Ücretsiz, üyelik yok. Android telefonunda aç. ÖSYM ile ilgisi yoktur.';
+const el=(t,o={},...c)=>{const e=Object.assign(document.createElement(t),o);e.append(...c);return e};
+
+// Kıvılcımlar
+const c=$('kiv'),x=c.getContext('2d'),az=matchMedia('(prefers-reduced-motion:reduce)').matches;let P=[],don=0;
+const boy=()=>{c.width=c.clientWidth;c.height=c.clientHeight};boy();addEventListener('resize',boy);
+function patlat(px,py,r,n){if(az)return;for(let i=0;i<n;i++){const a=Math.random()*7,v=1+Math.random()*6;P.push({x:px,y:py,a:Math.cos(a)*v,b:Math.sin(a)*v-2,o:1,r:sec(r),k:1.5+Math.random()*2.5})}if(!don)don=requestAnimationFrame(ciz)}
+function ciz(){x.clearRect(0,0,c.width,c.height);P=P.filter(p=>p.o>0);for(const p of P){x.globalAlpha=p.o;x.strokeStyle=p.r;x.lineWidth=p.k;x.lineCap='round';x.beginPath();x.moveTo(p.x,p.y);x.lineTo(p.x-p.a*2.2,p.y-p.b*2.2);x.stroke();p.x+=p.a;p.y+=p.b;p.b+=.22;p.o-=.026}don=P.length?requestAnimationFrame(ciz):0}
+const RENK=['#fff','#FFD25A','#58B7FF','#ff5a4a'];
+addEventListener('pointerdown',e=>patlat(e.clientX+scrollX,e.clientY+scrollY,RENK,14));
+const carp=()=>{if(slayt!==0||$('dlg').open)return;const a=$('mavi').getBoundingClientRect(),b=$('kizil').getBoundingClientRect();patlat((a.right+b.left)/2,a.top+scrollY+a.height*.4,RENK,22)};
+if(!az)[.18,.46,.78].forEach(o=>setTimeout(()=>{carp();setInterval(()=>document.hidden||carp(),4200)},o*4200));
+
+// Uygulamadan gerçek ekranlar: [görüntü, başlık, maddeler]
+let slayt=0;
+const N=[['dersler','49 konu, 6 ders',['Türkçe, Matematik, Tarih, Coğrafya, Vatandaşlık, Güncel Bilgiler','Tek konu seç ya da karışık çöz','Sen seçerken bulutlar dövüşür']],
+['dogru','Bilirsen över gibi yapar',['Bulut maviye döner, göz kırpar','Laf, sorunun konusundan gelir','Cevabın nedeni altında yazar']],
+['yanlis','Bilemezsen alev alır',['Bulut ateş topuna döner','Kalın sesle laf sokar','Doğru cevabı ve nedenini gösterir']],
+['sozlu','Sözlüye kaldırır',['Soruyu sesli sorar','Buluta dokunup konuşarak cevaplarsın','Dinlerken kulaklarını çıkarır']],
+['deneme','Her gün yeni sınav',['Günün sınavı: herkese aynı 10 soru','Tek hakkın var, serin bozulmasın','Süreli denemeler soru havuzu büyüdükçe açılır']],
+['sonuc','Arkadaşınla kapıştırır',['Aynı 10 soruyu ikiniz de çözersiniz','Eşitlikte hızlı olan kazanır','Kazananı bulut açıklar']],
+['arsiv','Yanlışını unutmaz',['Bilemediğin soru arşive düşer','Doğru çözene kadar orada bekler','Soru çözmek için internet gerekmez']]];
+const resim=(n,o={})=>el('img',{src:n+'.webp',alt:'',width:432,height:857,...o});
+let dn=0;const goster=i=>{dn=(i+N.length)%N.length;const[n,b,m]=N[dn];$('dres').src=n+'.webp';$('dres').alt='Uygulama ekranı: '+b;$('dbas').textContent=b;$('dmad').replaceChildren(...m.map(t=>el('li',{textContent:t})));if(!$('dlg').open)$('dlg').showModal()};
+$('dg').onclick=()=>goster(dn-1);$('di').onclick=()=>goster(dn+1);$('dk').onclick=()=>$('dlg').close();$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};$('dres').onclick=()=>goster(dn+1);
+$('dlg').onkeydown=e=>{if(e.key==='ArrowRight')goster(dn+1);if(e.key==='ArrowLeft')goster(dn-1)};
+N.forEach(([n,b,m],i)=>$('ray').append(el('button',{className:'slayt',onclick:()=>goster(i),ariaLabel:b+', büyüt'},resim(n),el('div',{},el('b',{className:'k',textContent:b}),...m.slice(0,2).map(t=>el('span',{textContent:t}))))));
+let el_=0;const TOP=N.length+1,git=(i,y)=>{if(y)el_=Date.now();$('ray').scrollTo({left:((i+TOP)%TOP)*$('ray').clientWidth,behavior:az?'auto':'smooth'})};
+for(let i=0;i<TOP;i++)$('nok').append(el('button',{ariaLabel:`${i+1}. görüntü`,className:i?'':'o',onclick:()=>git(i,1)}));
+$('ray').onscroll=()=>{const i=Math.round($('ray').scrollLeft/$('ray').clientWidth);if(i!==slayt){$('nok').children[slayt].className='';slayt=i;$('nok').children[i].className='o'}};
+$('once').onclick=()=>git(slayt-1,1);$('sonra').onclick=()=>git(slayt+1,1);
+$('vitrin').addEventListener('pointerdown',()=>el_=Date.now());$('ray').onkeydown=e=>{const y={ArrowRight:1,ArrowLeft:-1}[e.key];if(y){e.preventDefault();git(slayt+y,1)}};
+if(!az)setInterval(()=>{if(!document.hidden&&!$('dlg').open&&Date.now()-el_>9000)git(slayt+1)},5000);
+
+// Buluta dokununca laf
+const LAF={m:['Sen kazanırsın demek isterdim ama yalan söyleyemiyorum.','Aferin, dokunmayı biliyorsun. Üç net eder.','İndir hadi, burada durmakla atanılmıyor.','Ben iyi olanım. Ötekine sakın dokunma.'],
+k:['Çek elini, yanlış cevapların hâlâ sıcak!','Kitabın kapağını açmamışsın, burada düğmeye basıyorsun!','Lozan aylar sürdü, sen iki dakikada pes ettin!','Rakibin şu an soru çözüyor. Sen bulut elliyorsun!']};
+let son='',z=0;
+const yaz=(k,l)=>{son=l;z=Date.now();$('balon').className='balon '+k;$('balon').textContent=l};
+const konus=k=>{let l;do l=sec(LAF[k]);while(l===son);yaz(k,l)};
+$('mavi').onclick=()=>konus('m');$('kizil').onclick=()=>konus('k');
+setInterval(()=>{if(!document.hidden&&Date.now()-z>7000)konus($('balon').classList.contains('m')?'k':'m')},1500);
+
+// Düello kodu: uygulamadakinin aynısı (src/servis/yaris.js)
+const H='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',coz=s=>[...s].reduce((a,c)=>a*32+H.indexOf(c),0);
+const kodOku=s=>{const m=String(s||'').toUpperCase().replace(/İ/g,'I').match(/MTR[-\s]*([A-Z2-9]{5})[-\s]*([A-Z2-9]{6})/);if(!m)return;const t=m[1]+m[2],g=t.slice(0,10);
+  if([...t].some(c=>!H.includes(c))||H[[...g].reduce((a,c,i)=>(a*7+H.indexOf(c)*(i+3))%31,5)]!==t[10])return;
+  const sn=coz(g.slice(8))*2;return{kod:`MTR-${m[1]}-${m[2]}`,dogru:coz(g[7]),sure:sn>=60?`${sn/60|0} dk ${sn%60} sn`:sn+' sn'}};
+const davet=kodOku(new URLSearchParams(location.search).get('d'));
+
+const S=[["Türkiye'nin en büyük gölü hangisidir?",['Tuz Gölü','Van Gölü','Beyşehir Gölü'],1,"Van'ın kedisi bile alkışladı, o da tek patiyle.",'Bu cevabı duyan balıklar başka göle taşındı.'],
+["İstanbul hangi yılda fethedildi?",['1071','1299','1453'],2,'Bildin. Fatih gemileri boşuna yürütmemiş.','Fatih seni bekleseydi gemiler hâlâ karadaydı.'],
+["40 sayısının 3/8'i kaçtır?",['12','15','18'],1,'Kesirler sana selam söyledi, şaşkınlar.','Kırk kere anlatsam üçü sekize bölünmez, sen bölündün.'],
+["Ankara hangi yılda başkent oldu?",['1920','1923','1938'],1,'Doğru. Ankara seninle gurur duyar, belli etmez.','Ankara bunu duydu, denizi olmadığına ilk kez sevindi.'],
+["İstiklal Marşı'nın şairi kimdir?",['Mehmet Âkif Ersoy','Namık Kemal','Yahya Kemal'],0,'Bildin. On kıtayı da ezbere oku, tam inanayım.','Her pazartesi sıraya girdin, demek dudak oynatıyordun.'],
+["Türkiye'nin en yüksek dağı hangisidir?",['Erciyes','Uludağ','Ağrı Dağı'],2,'Zirvedesin. Aşağı bakma, netlerin görünür.','Dağ yerinde duruyor, senin netler yuvarlandı.'],
+["TBMM ne zaman açıldı?",['19 Mayıs 1919','23 Nisan 1920','29 Ekim 1923'],1,'Aferin, şiir okumaya kürsüye çıkabilirsin.','Çocuklar yıllardır bayramını kutluyor, sana haber verilmemiş.'],
+["Harf İnkılabı hangi yılda yapıldı?",['1924','1928','1934'],1,'Harfler yerine oturdu, sıra sende.','Alfabe değişeli yüz yıl olacak, sen hâlâ ilk harfte bekliyorsun.']];
+let no=0,ds=0;
+const tus=(yazi,f,o={})=>el('button',{textContent:yazi,onclick:f,...o});
+const soru=()=>{const q=S[no%S.length],l=el('div',{className:'siklar'}),r=el('p',{className:'lafi'});
+  q[1].forEach((s,i)=>l.append(tus(s,e=>{const d=i===q[2];if(d)ds++;[...l.children].forEach(b=>b.disabled=true);l.children[q[2]].className='d';if(!d)e.target.className='y';r.textContent=q[d?3:4];yaz(d?'m':'k',q[d?3:4]);no++;
+    $('pic').append(el('div',{className:'siklar iki'},el('p',{textContent:`${no} soruda ${ds} doğru`,style:'align-self:center;font-weight:700'}),tus('Sıradaki soru',soru,{className:'d'})))})));
+  $('pic').replaceChildren(el('p',{textContent:q[0],style:'font-weight:700;font-size:18px'}),l,r)};
+const adres=location.origin.startsWith('http')?location.origin+location.pathname:'';
+const DERT={'Hiç çalışmadım':'Kitap seni özledi. Kapağını açsan tanımaz, o kadar olmuş.','Netim düştü':'Düşen netin sesini buradan duydum, alt komşu şikâyetçi.','Yarın başlarım':'Yarın da aradı, "bana güvenmesin" dedi.','Matematik zor':'Matematik de senin için aynısını söylüyor.','Uykum var':'Uyu tabii. Rakibin de rüyanda soru çözsün.','Bu sene kesin':'Bu cümleyi arşivledim, geçen senekinin yanına.'};
+const T=[
+['Soru çöz','r','M9 9a3 3 0 1 1 4 3c-1 .5-1 1-1 2M12 18h.01M3 3h18v18H3z',soru],
+['Düello kodu','m2','M4 4l12 12M20 4L8 16M5 15l4 4M19 15l-4 4M4 20l3-3M20 20l-3-3',()=>{
+  const r=el('div',{style:'margin-top:9px'}),g=k=>r.replaceChildren(...(k?[el('p',{textContent:`Rakibin 10'da ${k.dogru} yaptı, ${k.sure}. Aynı sorular sana da gelecek.`,style:'font-weight:700;font-size:17px'}),el('p',{textContent:'Uygulama yoksa önce indirip kur, sonra buraya dön.',style:'margin:4px 0 9px'}),el('a',{className:'btn',textContent:'Kurdum, düelloya gir',href:android?`intent://d/${k.kod}#Intent;scheme=matrakpss;package=com.matrakpss.app2;S.browser_fallback_url=${encodeURIComponent(location.href.split('#')[0])};end`:'matrakpss://d/'+k.kod})]:[el('p',{textContent:'Kod tanınmadı. MTR- ile başlayan kodun tamamını yapıştır.'})]));
+  const i=el('input',{id:'kod',placeholder:'MTR-',autocomplete:'off',value:davet?davet.kod:''});
+  $('pic').replaceChildren(el('div',{className:'gir',style:'align-items:end'},el('label',{},'Arkadaşından gelen kod',i),tus('Bak',()=>g(kodOku(i.value)),{className:'btn'})),r);if(davet)g(davet);else r.append(el('p',{textContent:'Kodun yok mu? Uygulamada Deneme sekmesinden Meydan oku\'ya bas, 10 soruyu çöz, çıkan mesajı arkadaşına yolla.'}))}],
+['Laf ye','s','M4 5h16v11H9l-5 4z',()=>{const r=el('p',{className:'lafi',textContent:'Derdini seç, bulut teselli etmesin.'});$('pic').replaceChildren(el('div',{className:'siklar',style:'margin:0'},...Object.keys(DERT).map(d=>tus(d,()=>{r.textContent=DERT[d];yaz('k',DERT[d])}))),r)}],
+['Net hesapla','w','M5 3h14v18H5zM8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01',()=>{
+  const a=el('input',{type:'number',id:'dogru',min:0,max:120,inputMode:'numeric',placeholder:'0'}),b=el('input',{type:'number',id:'yanlis',min:0,max:120,inputMode:'numeric',placeholder:'0'}),n=el('p',{className:'k buyuk',textContent:'0 net',style:'margin-top:12px'}),h=el('p',{textContent:'120 soru üzerinden. Dört yanlış bir doğruyu götürür.'});
+  const f=()=>{const d=Math.max(0,+a.value||0),y=Math.max(0,+b.value||0),as=d+y>120;n.textContent=as?'Olmadı':String(Math.max(0,d-y/4)).replace('.',',')+' net';h.textContent=as?'Doğru ve yanlış toplamı 120\'yi geçemez.':'120 soru üzerinden. Dört yanlış bir doğruyu götürür.'};a.oninput=b.oninput=f;
+  $('pic').replaceChildren(el('div',{className:'gir',style:'margin:0'},el('label',{},'Doğru',a),el('label',{},'Yanlış',b)),n,h)}],
+['Kaç gün kaldı','m2','M4 5h16v16H4zM4 10h16M8 3v4M16 3v4','gun'],
+['Neler var','r','M12 3l2.7 5.7 6.3.8-4.6 4.3 1.2 6.2L12 17l-5.6 3 1.2-6.2L3 9.5l6.3-.8z',()=>$('pic').replaceChildren(el('div',{className:'bliste'},...N.map(([,b],i)=>tus(b,()=>goster(i)))))],
+['Nasıl kurulur','w','M7 2h10v20H7zM11 18h2',()=>$('pic').replaceChildren(el('ol',{},...["Uygulamayı indir'e bas, tarayıcı sorarsa kabul et.",'İnen dosyayı aç. Play Store\'da olmadığı için telefonun uyarır, tarayıcına "bilinmeyen uygulama yükleme" izni ister.',"Yükle'ye bas ve aç. Sonra o izni ayarlardan kapatabilirsin."].map(t=>el('li',{textContent:t}))))],
+["WhatsApp'tan yolla",'g','M21 3L10 14M21 3l-7 18-4-7-7-4z',()=>open_('https://wa.me/?text='+encodeURIComponent('KPSS çalışırken seninle dalga geçen bulut: MatraKPSS\n'+adres))],
+['Bağlantıyı kopyala','s','M9 9h12v12H9zM5 15H3V3h12v2',async b=>{const s=b.lastChild;try{await navigator.clipboard.writeText(adres);s.textContent='Kopyalandı'}catch{s.textContent='Kopyalanamadı'}setTimeout(()=>s.textContent='Bağlantıyı kopyala',1800)}]];
+const open_=u=>{location.href=u};
+const SINAV=new Date('2027-09-12T10:15:00+03:00'),gun=()=>Math.ceil((SINAV-Date.now())/864e5);
+if(gun()>0)$('sayac').textContent=`KPSS'ye ${gun()} gün`;
+const gunPano=()=>$('pic').replaceChildren(el('p',{className:'k buyuk',textContent:gun()>0?gun()+' gün':'Sınav geçti'}),el('p',{textContent:'2027 KPSS lisans Genel Yetenek ve Genel Kültür, 12 Eylül 2027 Pazar.',style:'margin:4px 0 10px'}),el('p',{className:'lafi',textContent:gun()>0?`Günde 20 soru çözsen ${(gun()*20).toLocaleString('tr-TR')} soru eder. Bugün başlarsan tabii.`:''}));
+let onceki;
+const ac=(ad,f,b)=>{onceki=b;$('pbas').textContent=ad;$('alan').classList.add('acik');f();document.querySelector('.pano').scrollTop=0;$('pbas').focus({preventScroll:true})};
+$('geri').onclick=()=>{$('alan').classList.remove('acik');onceki?.focus({preventScroll:true})};
+$('sayac').onclick=e=>ac('Kaç gün kaldı',gunPano,e.currentTarget);
+const NS='http://www.w3.org/2000/svg';
+T.forEach(([ad,r,yol,f],i)=>{const b=el('button',{className:r}),s=document.createElementNS(NS,'svg'),p=document.createElementNS(NS,'path');s.setAttribute('viewBox','0 0 24 24');p.setAttribute('d',yol);s.append(p);b.append(s,el('span',{textContent:ad}));b.onclick=()=>i>6?f(b):ac(ad,f==='gun'?gunPano:f,b);$('kutular').append(b)});
+// Kayan haber bandı: her haber bir yere götürür
+const tikla=i=>()=>$('kutular').children[i].click();
+const HB=[['Son dakika: Bir aday "yarın başlarım" dedi, yarın kabul etmedi',tikla(2)],['Mavi ve kırmızı bulut yine kapıştı, araya giren olmadı',()=>git(0,1)],[gun()>0?`Sınava ${gun()} gün kaldı, kitaplar sahibini arıyor`:'Sınav bitti, kitaplar tatilde',tikla(4)],['Van Gölü açıkladı: "Beni hâlâ Tuz Gölü sanıyorlar"',tikla(0)],['Arkadaş arasında düello: Kaybeden bulutu suçladı',()=>goster(5)],['Sözlüye kalkan aday "ııı" dedi, bulut tutanağa geçirdi',()=>goster(3)],['Dört yanlış bir doğruyu yine götürdü, geri getirmedi',tikla(3)]];
+for(let k=0;k<2;k++)HB.forEach(([t,f])=>$('akis').append(el('button',{textContent:t,onclick:f,...(k?{tabIndex:-1,ariaHidden:'true'}:{})})));
+if(davet)$('kutular').children[1].click();
+}
+</script>
+</body>
+</html>
