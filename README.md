@@ -26,4 +26,10 @@ iPhone'da çalışmaz.
 
 - Bu bir deneme sürümüdür, soru havuzu büyüyor.
 - ÖSYM ile ilgisi yoktur.
-- © 2026 MatraKPSS. Tüm hakları saklıdır.
+
+## Yapımcı
+
+**Nadir KARAN**, fikir, tasarım ve geliştirme.
+İlk yayın: 24 Aralık 2026.
+
+© 2026 Nadir KARAN. Tüm hakları saklıdır. İzinsiz kopyalanamaz, değiştirilemez, yeniden yayımlanamaz.

@@ -9,6 +9,8 @@
 <meta property="og:description" content="Aynı 10 KPSS sorusu, iki kişi, dalga geçen bir bulut. İndir, kapış.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://matrakpss.github.io/kapak.jpg">
+<meta name="author" content="Nadir KARAN">
+<meta name="copyright" content="© 2026 Nadir KARAN. Tüm hakları saklıdır.">
 <meta name="theme-color" content="#0D0E13">
 <link rel="icon" href="simge.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,7 +24,7 @@ h1,h2,.k{font-family:"Barlow Condensed",Impact,sans-serif;font-weight:900;font-s
 p{margin:0}
 button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;padding:0}
 h2:focus{outline:0!important}:focus-visible{outline:3px solid var(--sari);outline-offset:2px}
-.kok{position:relative;isolation:isolate;overflow:clip;height:100svh;min-height:580px;display:grid;gap:9px 28px;padding:12px max(14px,calc((100vw - 1060px)/2)) 12px;grid-template:"ust" auto "arena" minmax(150px,1fr) "bant" auto "alan" auto "indir" auto/minmax(0,1fr)}
+.kok{position:relative;isolation:isolate;overflow:clip;height:100svh;min-height:600px;display:grid;gap:9px 28px;padding:12px max(14px,calc((100vw - 1060px)/2)) 12px;grid-template:"ust" auto "arena" minmax(150px,1fr) "bant" auto "alan" auto "indir" auto/minmax(0,1fr)}
 .kok::before{content:"";position:absolute;inset:0;z-index:-3;background:#a81f1e;clip-path:polygon(58% 0,100% 0,100% 100%,42% 100%)}
 .isin{position:absolute;z-index:-2;left:50%;top:32%;width:260vmax;height:260vmax;margin:-130vmax;opacity:.16;background:repeating-conic-gradient(#fff 0 5deg,transparent 5deg 15deg);-webkit-mask:radial-gradient(circle,#000 5%,transparent 42%);mask:radial-gradient(circle,#000 5%,transparent 42%);animation:don 70s linear infinite}
 #kiv{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
@@ -93,6 +95,7 @@ dialog::backdrop{background:#0D0E13cc}
 .btn{min-height:44px;border-radius:11px;background:var(--mavi);color:#0D0E13;font-weight:700;padding:0 16px;display:inline-grid;place-items:center;text-decoration:none;flex:none}
 .buyuk{font-size:46px;color:#fff}
 .alt{grid-area:indir;text-align:center;font-size:13px}
+.imza{margin-top:3px;font-size:13px}
 .indir{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;border-radius:15px;background:var(--sari);color:#14151C;text-decoration:none;font-size:27px;box-shadow:0 4px 0 #0D0E13;margin-bottom:9px;overflow:hidden;isolation:isolate}
 .indir:active{transform:translateY(3px);box-shadow:0 1px 0 #0D0E13}
 .indir svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
@@ -116,7 +119,7 @@ dialog::backdrop{background:#0D0E13cc}
     <div class="kutular" id="kutular"></div>
     <section class="pano" aria-live="polite"><div class="pust"><h2 id="pbas" tabindex="-1"></h2><button class="geri" id="geri">Geri</button></div><div id="pic"></div></section>
   </main>
-  <div class="alt"><a class="indir k" href="MatraKPSS.apk"><svg viewBox="0 0 24 24"><path d="M12 3v12M6 10l6 6 6-6M4 21h16"/></svg>Uygulamayı indir</a><p id="not">Ücretsiz, üyelik yok. Android için, 92 MB. ÖSYM ile ilgisi yoktur.</p></div>
+  <div class="alt"><a class="indir k" href="MatraKPSS.apk"><svg viewBox="0 0 24 24"><path d="M12 3v12M6 10l6 6 6-6M4 21h16"/></svg>Uygulamayı indir</a><p id="not">Ücretsiz, üyelik yok. Android, 92 MB. ÖSYM ile ilgisi yoktur.</p><p class="imza">Yapımcı: <b>Nadir KARAN</b> © 24 Aralık 2026</p></div>
 </div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gm" x2="0" y2="1"><stop stop-color="#D6F0FF"/><stop offset="1" stop-color="#3D9BEB"/></linearGradient><radialGradient id="gk" cy=".62" r=".65"><stop stop-color="#FF9A2B"/><stop offset=".6" stop-color="#F2452C"/><stop offset="1" stop-color="#8E1016"/></radialGradient><linearGradient id="gi" x2="0" y2="1"><stop stop-color="#FF7A22"/><stop offset="1" stop-color="#FFD25A"/></linearGradient>
 <path id="govde" d="M44 120 C22 120 12 104 18 88 C8 70 24 50 44 54 C48 30 76 18 96 32 C112 14 146 20 152 46 C176 42 192 66 180 86 C190 104 176 122 156 120 C154 136 146 148 138 140 C132 134 128 134 122 146 C116 158 106 156 102 144 C98 134 92 134 86 146 C80 158 68 154 66 142 C63 130 50 138 44 120 Z"/>
