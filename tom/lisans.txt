@@ -169,3 +169,6 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ==== CC0 (kamu malı) ====
 ambientCG (dokular), Poly Haven (dokular, gökyüzü, eşyalar), OpenGameArt (arabalar)
+
+==== Google Mobile Ads SDK ====
+Reklamlar Google Mobile Ads SDK ile gösterilir (Google hizmet koşullarına tabidir).
